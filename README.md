@@ -1,11 +1,18 @@
 # Lente Buff
 
+## ⬇️ [Download for Windows / Scarica per Windows](https://github.com/Hanridar/LenteBuff/releases/download/v0.9.0-beta/LenteBuff_0.9.0-beta_Windows.zip)
+
+**v0.9.0-beta · Windows 10/11 · Portable · 24.3 MB**
+
+[Release notes and SHA-256 checksum](https://github.com/Hanridar/LenteBuff/releases/tag/v0.9.0-beta)
+
+
 A portable Windows screen magnifier and visual tracker for selected game HUD icons. Built to make short-lived buffs and small counters easier to read without changing the game's files or memory.
 
 [Italian guide](LEGGIMI.txt) · [English guide](README_EN.md) · [Changelog](CHANGELOG.md)
 
 ## Download and use
-1. Download the Windows ZIP from the repository's Releases section (once published).
+1. Download the Windows ZIP from the repository's Releases section.
 2. Extract it to a writable folder and run `LenteBuff.exe`. No Python installation is needed for the portable build.
 3. Choose English or Italiano in Language / Lingua and reopen the app if you change the language.
 4. In windowed/borderless mode, learn a rectangle covering the buff bar and select the icons you want to track. Press Enter to save.
