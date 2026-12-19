@@ -1,0 +1,333 @@
+LENTE BUFF — beta 0.9.0
+========================
+
+Ingranditore di zone dello schermo, con riconoscimento visivo sperimentale.
+Non legge dati interni, non modifica giochi, non simula input. Non invia
+screenshot o dati in rete. Il programma non è approvato da Blizzard:
+non è possibile garantire compatibilità con regole/anti-cheat.
+
+NOVITÀ 0.9.0 — BETA PUBBLICA
+Seleziona English o Italiano da Language / Lingua e riavvia l’app.
+I profili e le modalità interne non cambiano. L’icona è originale.
+Crea_Eseguibile.bat prepara anche uno ZIP senza profili e il checksum.
+Il codice originale è distribuito con licenza MIT.
+
+NOVITÀ 0.8.2 — PRECISIONE NELLE CATTURE RAPIDE
+Muovi il cursore sulla barra registrata: la lente 4× mostra i
+pixel sotto il cursore, con croce e guide separate dalla barra.
+Disegna il ritaglio, poi nell'anteprima correggibile trascina
+il contorno giallo, gli angoli oppure l'interno del rettangolo.
+Usa le frecce sulla barra o nell'anteprima per spostare di 1 px,
+Shift+frecce per 5 px. M o la spunta Lente attivano/disattivano
+la lente di precisione. Restano disponibili i valori X/Y/L/H.
+Per disegnare una nuova selezione trascina direttamente sulla barra.
+L'anteprima mantiene il ritaglio anche cambiando fotogramma.
+Il riconoscimento e le impostazioni del profilo sono invariati.
+
+NOVITÀ 0.8.1 — CORREZIONE DELLA REVISIONE
+La barra catturata ora viene mostrata nel riquadro di revisione.
+Sono indicate anche le coordinate e le dimensioni originali dell’area.
+Nessuna modifica alla cattura o al riconoscimento.
+
+NOVITÀ 0.8 — INTERFACCIA SCURA E CATTURE RAPIDE
+Chiudi la versione precedente, fai una copia di impostazioni.json
+ed estrai nella stessa cartella sovrascrivendo i file del programma.
+Non cancellare impostazioni.json né .venv: i profili restano validi.
+
+La finestra principale mostra l'elenco dei buff, le icone apprese,
+il nome, la modalità e lo zoom di ciascuno. Seleziona un buff e
+premi Modifica (oppure doppio clic) per rinominarlo, cambiare zoom,
+modalità, visibilità, avviso e ritaglio. Rimuovi elimina solo il
+buff selezionato. Il riconoscimento dalla 0.7.2 resta invariato.
+
+Prima impara l'intera area dei buff. Con il gioco visibile:
+  Ctrl+Alt+A         = cattura istantanea dell'area buff
+  Ctrl+Alt+Shift+A   = sequenza di circa 2 secondi, fino a 20 frame
+  Ctrl+Alt+L         = mostra/nascondi lente
+Non serve Alt+Tab, non appare un selettore durante la cattura.
+Se una scorciatoia è già occupata, la finestra principale lo indica.
+Mantieni la lente fuori dall'area buff. Se si sovrappone,
+la cattura viene rifiutata. Usa finestra senza bordi.
+
+Dopo il combattimento, torna alla finestra Lente Buff e apri
+Rivedi catture. Scegli una cattura, scorri i fotogrammi, ritaglia
+l'icona includendo la cornice. X/Y sono relativi all'area catturata.
+L/H indicano larghezza e altezza, in pixel. Applica pixel per
+correggere il ritaglio; l'anteprima mostra il risultato.
++ Nuovo buff aggiunge un'icona senza toccare le precedenti.
+Per aggiungere una variante, seleziona il buff nel menu e usa
+Dimensioni del buff scelto, poi correggi X/Y e premi Aggiungi variante.
+Puoi ripetere su un altro fotogramma, anche appena aggiunto.
+Le varianti sono utilizzate solo in Standard (2 alternative).
+Per i timer a orologio, seleziona Animato o Animato tollerante
+in Modifica; queste modalità usano il ritaglio principale.
+
+Le ultime 5 catture sono mantenute localmente solo in RAM
+(con limite complessivo di 96 MiB); scompaiono alla chiusura.
+Il numero e la durata dei fotogrammi dipendono dalla velocità del PC.
+Le icone effettivamente apprese vengono salvate nel profilo.
+Rivedi le catture nel profilo e nell'area originali.
+Il metodo manuale di acquisizione resta disponibile.
+La finestra di configurazione non deve coprire l'area catturata.
+
+NOVITÀ 0.7.2 — RIFILA I BUFF GIÀ ACQUISITI
+In Impostazioni per buff, nella colonna Ritaglio, scegli Rifila.
+Compare l'immagine originale memorizzata, ingrandita. Imposta i
+margini Sinistra, Alto, Destra e Basso in pixel, oppure trascina
+i bordi/angoli gialli verso l'interno. Mantieni intatta la cornice
+dell'icona. Le dimensioni risultanti sono mostrate in tempo reale.
+Azzera margini ripristina la selezione iniziale prima del salvataggio.
+Salva ritaglio applica gli stessi margini anche alle eventuali immagini
+alternative; non cambia modalità, nome, zoom o posizione impostata.
+Non serve riaprire il gioco. Fai una copia del profilo prima di
+rifilare: i pixel rimossi non sono recuperabili dall'immagine rifilata.
+Ri-acquisisci (ex Modifica) resta disponibile per aggiungere pixel
+fuori dal ritaglio originale o catturare una nuova immagine.
+Il motore di riconoscimento è invariato.
+
+NOVITÀ 0.7.1 — PREVIEW E CORREZIONE DEL RITAGLIO
+Quando rilasci il mouse dopo aver selezionato un buff, compare
+un'anteprima fissa fino a 6x, con il contorno giallo, X/Y e misura
+in pixel. Puoi trascinare direttamente dentro l'anteprima: il corpo
+sposta la selezione, i bordi o angoli la ridimensionano. Le frecce
+spostano di 1 px, Shift+frecce di 5 px. M nasconde/mostra l'anteprima.
+P apre i campi X/Y, larghezza e altezza del ritaglio selezionato:
+puoi anche spuntare "Usa queste dimensioni per i prossimi ritagli".
+P prima di disegnare consente di fissare solo larghezza/altezza;
+in quel caso clicca/trascina dal punto di partenza del rettangolo.
+La misura fissa vale per la sessione corrente. N consente una nuova
+selezione, INVIO conferma il tutto, ESC annulla.
+
+Per modificare una selezione già salvata: Impostazioni per buff >
+Ri-acquisisci (colonna Ritaglio). Il programma salva le eventuali modifiche
+alle opzioni del dialogo e cattura di nuovo la schermata dopo 3 sec.
+Fai in modo che il buff sia visibile. Se viene riconosciuto, il suo
+ritaglio viene preselezionato nella posizione attuale; altrimenti
+disegnalo manualmente. Controlla che l'icona sia quella giusta, correggi
+il ritaglio e premi INVIO. N consente di ridisegnare il singolo buff.
+Nome, zoom, modalità, disposizione, posizione e altri buff restano
+invariati. Le immagini alternative del buff corretto sono rimosse
+perché potrebbero non corrispondere al nuovo ritaglio: riapprendile
+se servono. ESC annulla la correzione.
+Il motore di riconoscimento non è cambiato.
+
+NOVITÀ 0.7 — MODIFICA RITAGLI E PROFILI
+Chiudi la 0.6, fai una copia di impostazioni.json, poi estrai i file
+nella stessa cartella sovrascrivendo quelli vecchi. Non cancellare
+impostazioni.json né .venv. Nessuna icona deve essere riappresa.
+
+RITAGLIO CORREGGIBILE
+- Disegna un rettangolo come prima. Prima di premere INVIO, clicca il
+  rettangolo già disegnato: il bordo giallo indica la selezione.
+- Trascina il corpo per spostarlo; i bordi o angoli per ridimensionarlo.
+- Frecce: sposta 1 pixel. Shift + frecce: sposta 5 pixel.
+- M: attiva/disattiva la lente 4x, anche durante la correzione.
+- N: forza il prossimo ritaglio nuovo (utile con icone ravvicinate).
+- A: seleziona l'area generale se appena disegnata o in modifica area.
+- Tasto destro / Backspace: annulla l'ultimo ritaglio, INVIO conferma,
+  ESC annulla l'intera operazione.
+- L'area gialla di ricerca si cambia senza riapprendere i buff con
+  "Modifica area buff (mantieni icone)". Torna al gioco nei 3 secondi:
+  sposta/ridimensiona l'area esistente, oppure premi N e disegnane
+  una nuova. INVIO salva. Dimensioni delle icone restano le stesse;
+  se il gioco ha cambiato scala UI, occorre riapprendere i ritagli.
+
+PROFILI E SCORCIATOIA
+- Ctrl+Alt+L mostra o nasconde la lente anche mentre il gioco ha focus.
+  Se Windows non consente di registrare la scorciatoia, resta il pulsante.
+- Esporta profilo: crea un JSON con nome, icone, varianti, impostazioni,
+  area di ricerca e posizioni del profilo attivo. Contiene ritagli di
+  immagini; verifica il contenuto prima di condividerlo.
+- Importa profilo: crea una copia separata, non sovrascrive i profili
+  esistenti. Se risoluzione o UI differiscono, controlla l'area e le
+  dimensioni delle icone. Non include tutte le altre configurazioni.
+
+AVVISO FACOLTATIVO
+In "Impostazioni per buff" puoi attivare "Avviso attivazione": bordo
+giallo per circa 0,9 secondi quando un buff appreso diventa visibile.
+Non legge il numero delle cariche: non è un avviso a soglia numerica.
+Disattivato per impostazione predefinita. Il motore di riconoscimento
+è identico alla 0.6.
+
+ESEGUIBILE WINDOWS
+Avvia_Lente.bat funziona come nella 0.6. Per creare un EXE autonomo,
+esegui Crea_Eseguibile.bat su Windows con Python installato e rete
+disponibile. Produce dist\LenteBuff.exe. Il file standalone viene
+creato sulla tua macchina; questo archivio non contiene un EXE già
+compilato. Copia eventuale impostazioni.json accanto all'EXE.
+Il codice di riconoscimento e le immagini restano locali.
+
+NOVITÀ 0.6 — PERSONALIZZAZIONE E RITAGLIO PRECISO
+Chiudi la versione precedente e copia i file nella stessa cartella.
+Conserva impostazioni.json (consigliata una copia di sicurezza).
+Il riconoscimento è identico alla 0.5. Ora puoi apprendere fino a 12 buff.
+Non serve riapprendere quelli esistenti: le impostazioni migrano.
+
+Seleziona il buff nell’elenco e premi Modifica.
+- Nome: serve a riconoscere l'icona nel pannello e negli altri dialoghi.
+- Zoom: Globale segue il valore principale; 1, 1.5, 2, 2.5, 3 o 4
+  imposta un ingrandimento indipendente, in tutte le disposizioni.
+- Modalità: Standard, Animato e Animato tollerante come prima.
+- Nascondi se assente: l'icona scompare completamente quando la lente
+  è BLOCCATA. Sbloccala per far tornare i riquadri vuoti, riposizionarli
+  o spostare la striscia. Non cambia la posizione degli altri buff.
+  Solo i buff appresi automaticamente possono scomparire.
+  Posiziona sempre la lente FUORI dall'area sorgente, anche se nascosta.
+
+Durante il ritaglio compare accanto al cursore una lente 4x.
+La croce indica il pixel reale; trascina come prima, usando la lente
+come guida. M consente di disattivarla/riattivarla.
+Non cambia la dimensione del ritaglio: resta in pixel originali.
+
+Se usi molti buff o molte varianti, osserva i ms di aggiornamento:
+12 FPS corrispondono a circa 83 ms per fotogramma, 5 FPS a 200 ms.
+Per profili grandi riduci gli FPS se la lente incide sul gioco.
+
+NOVITÀ 0.5 — AGGIUNGI E RIMUOVI BUFF
+Dopo aver appreso l'area della barra, premi "Aggiungi buff".
+Torna al gioco nei 3 secondi disponibili. L'area gialla è quella salvata:
+ritaglia soltanto i buff nuovi, senza ridisegnare l'area o quelli vecchi.
+Premi INVIO per aggiungerli; ESC annulla. Le nuove icone sono Standard
+e possono essere configurate singolarmente. Le impostazioni, varianti,
+posizioni e modalità precedenti non cambiano. Max 12 buff automatici.
+Non selezionare un buff già appreso: le sue coordinate possono cambiare.
+Seleziona il buff nell’elenco e premi Rimuovi.
+Anche rimuovendo l'ultima icona, l'area resta salvata nel profilo.
+Rimuovi e aggiungi se vuoi sostituire una singola icona.
+La modalità Animato (e Animato tollerante) è disponibile per ogni buff e
+usa solo l'immagine originale con riconoscimento dei contorni. Standard
+può usare l'originale e fino a due varianti aggiuntive.
+
+NOVITÀ 0.4.3 — CORNICE DEI BUFF ANIMATI
+Il colore della cornice viene appreso solo dalla fascia esterna stretta
+per evitare che il riempimento del timer venga scambiato per il bordo.
+Conserva i profili esistenti: nessuna nuova impostazione.
+Se l'icona ancora sparisce, controlla che il ritaglio originale includa
+l'intera cornice; se necessario registrala con il timer quasi scarico.
+Modalità Standard invariata.
+
+NOVITÀ 0.4.2 — CONTATORI DELLE CARICHE
+La modalità Animato ignora l'angolo inferiore destro durante il
+riconoscimento, ma mostra ancora l'intero quadrato e il numero attuale.
+Non conserva immagini precedenti e non inventa il valore delle cariche.
+Nessuna nuova impostazione: mantiene i profili della 0.4.1.
+La modalità Standard resta invariata.
+Test sintetici: 50 combinazioni di numeri e riempimenti, tutte riconosciute.
+
+NOVITÀ 0.4.1 — BUFF ANIMATI
+Per aggiornare, chiudi Lente Buff e copia i file dello ZIP nella cartella
+della 0.4, sovrascrivendo quelli esistenti. Conserva impostazioni.json
+(è consigliato farne una copia prima). I profili restano compatibili.
+Apri "Impostazioni per buff", seleziona "Animato" soltanto
+per Sopraffazione e premi "Salva modalità". Non serve ritagliare né
+registrare di nuovo i buff. Lascia gli altri su Standard e usa 12 FPS.
+In modalità Animato viene confrontata la forma del simbolo originale
+tramite i contorni: le varianti registrate con la 0.4 vengono conservate,
+ma non usate in questa modalità. Il bordo colorato resta verificato.
+Se il buff sparisce ancora, prova "Animato tollerante"; se compaiono
+falsi positivi, torna a "Animato" o "Standard". Non è un sistema che
+mantiene l'ultima icona in memoria: mostra solo corrispondenze attuali.
+Testato su immagini sintetiche, non ancora in Diablo IV.
+
+AVVIO
+1. Chiudi la versione precedente. Estrai lo ZIP in una nuova cartella.
+2. Avvia Avvia_Lente.bat. Occorre Python 3 con Tcl/Tk per Windows.
+3. Se NumPy manca, il launcher chiederà il permesso di installarlo
+   in una cartella virtuale locale (.venv). Serve Internet solo
+   per l'installazione. Non ci sono privilegi amministrativi.
+4. Metti il gioco in finestra senza bordi. Prova prima sul desktop.
+
+RICONOSCIMENTO
+1. Quando sono visibili tutti i buff desiderati, premi "Impara icone
+   e cerca automaticamente (3 sec)" e torna alla schermata del gioco.
+2. Sulla schermata congelata, disegna un rettangolo che comprenda
+   entrambe le righe della barra dei buff, lasciando abbastanza spazio
+   a destra per quelli che potrebbero comparire. Massimo 1100x240 pixel.
+   Non includere altri elementi del gioco inutilmente.
+3. Disegna un rettangolo stretto attorno a ogni icona da imparare,
+   una per volta, includendo tutto il quadrato e il numero. Max 12.
+   Consiglio: Risolutezza, Stoicismo, Sopraffazione, nell'ordine.
+   Tasto destro/Backspace annulla l'ultima selezione; ESC annulla tutto.
+4. INVIO conferma e mostra la lente. La posizione di ogni icona
+   nella lente non cambia anche se si sposta nella barra originale.
+   Un trattino indica un mancato riconoscimento o un buff assente;
+   NON indica con certezza che il buff sia assente.
+5. Se alcune icone vengono scambiate o non rilevate, ripeti la
+   registrazione con un ritaglio più preciso e icone ben visibili.
+   Il matching è sperimentale: animazioni, colori, ombre e icone
+   simili possono causare falsi positivi/falsi negativi.
+
+DISPOSIZIONE E BLOCCO
+- Zoom 1, 1.5, 2, 2.5, 3 o 4x. Parti da 1.5x o 2x.
+- Disposizione "Libere": ciascuna icona ha una finestrella separata.
+  Trascinale una alla volta. Orizzontale/Verticale le raggruppano.
+- Attiva "Blocca lente e lascia passare i clic" DOPO averle sistemate.
+  Il nuovo blocco usa stili della finestra Windows: se non funziona,
+  non collocare la lente sopra zone cliccabili. Da testare su Windows.
+- Profili e posizioni si salvano automaticamente in impostazioni.json.
+  Per importare i profili 0.2, copia il vecchio impostazioni.json
+  nella nuova cartella PRIMA dell'avvio; riaddestra le icone.
+
+PRESTAZIONI E LIMITI
+- Riconoscimento su una sola regione, 5 FPS di default, solo CPU,
+  niente GPU, niente OCR. Usa un'area stretta e poche icone.
+- Il pannello mostra i millisecondi di elaborazione per aggiornamento
+  e quante icone sono state riconosciute. Se compaiono scatti,
+  usa la modalità precedente (coordinate fisse) o chiudi la lente.
+- Evita di sovrapporre qualunque finestrella all'area sorgente:
+  in tal caso il riconoscimento si sospende.
+- Se risoluzione/scala UI cambiano, registra nuovamente le icone.
+- Windows 10/11, monitor principale, capture GDI. Il nuovo programma
+  è stato testato su immagini sintetiche, non in Diablo/Windows.
+- I nomi delle icone non sono interpretati: si confrontano pixel
+  con un modello locale, escludendo gran parte del bordo e dei numeri.
+
+CODICE
+lente_buff.py, riconoscimento.py, test_lente.py: apribili in VS Code.
+Test: python -m unittest -v, usando l'ambiente con NumPy.
+
+AGGIORNAMENTO 0.3.1
+- Il riconoscimento confronta anche la cornice colorata (quando è
+  distinguibile nel modello) e più pixel della parte centrale.
+- Per aggiornare dalla 0.3, chiudi l'app ed estrai i file direttamente
+  nella cartella che contiene Avvia_Lente.bat, sostituendo i file
+  omonimi. Non cancellare impostazioni.json o .venv: i profili
+  contengono già i modelli RGB e sono compatibili.
+- Perché il colore della cornice sia utile, il ritaglio originale
+  deve includere l'icona completa, cornice compresa.
+- Può ancora confondere icone graficamente identiche, soprattutto
+  se il colore della cornice è uguale; la verifica è sperimentale.
+
+AGGIORNAMENTO 0.4 — VARIANTI DI UN BUFF
+- Chiudi la lente. Prima di aggiornare conserva una copia del file
+  impostazioni.json, poi estrai i file dello ZIP nella cartella attuale
+  sostituendo gli omonimi. Non cancellare impostazioni.json o .venv.
+  I profili 0.3 e 0.3.1 sono compatibili. Se torni a una versione
+  precedente, non usare il profilo 0.4 senza averne fatto una copia:
+  la versione precedente non sa conservare le varianti.
+- Con un profilo a riconoscimento attivo, premi "Apprendi altre
+  immagini di un buff (15 sec)" e scegli l'icona dalla sua anteprima.
+- Premi Registra, torna alla schermata del gioco nei 3 secondi
+  successivi e gioca normalmente al manichino per circa 15 secondi.
+  La lente si nasconde durante la cattura. L'app si riapre alla fine.
+- Scorri i fotogrammi con la barra o i pulsanti freccia. Cerca
+  per esempio il buff parzialmente giallo, poi clicca al CENTRO di
+  quell'icona. Verifica il contorno verde e l'anteprima ingrandita;
+  i tasti Correggi ritaglio spostano il riquadro di un pixel.
+- Premi Aggiungi variante. Ripeti per una seconda immagine,
+  ad esempio completamente gialla. Clicca su una variante dalla
+  fila di anteprime per rimuoverla. Premi Salva varianti.
+- Ogni slot mantiene l'immagine originale e al massimo due
+  varianti. La posizione e gli altri buff rimangono invariati.
+- Nessun apprendimento automatico da immagini non confermate.
+  La registrazione contiene esclusivamente la zona sorgente,
+  resta in memoria e viene eliminata chiudendo la revisione.
+  Restano sul disco solo i piccoli ritagli confermati nel profilo.
+- Fino a 20 catture al secondo; per aree più grandi la frequenza
+  viene ridotta per rispettare il limite di memoria (~96 MiB).
+- Il confronto di immagini aggiuntive aumenta il costo di
+  riconoscimento. Mantieni 5 FPS all'inizio e valuta gli scatti;
+  a parità di area, poche varianti sono preferibili.
+- Su Windows il nuovo flusso di registrazione e revisione non è
+  ancora stato provato. Test sintetici per varianti, ambiguità,
+  compatibilità dei profili e riconoscimento: 20 superati.

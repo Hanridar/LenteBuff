@@ -1,0 +1,11 @@
+impostazioni.json
+impostazioni.tmp
+.venv/
+.build-venv/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+LenteBuff_*_Windows.zip
+LenteBuff_*_Windows.zip.sha256
