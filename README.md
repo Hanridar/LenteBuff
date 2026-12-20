@@ -11,6 +11,18 @@ A portable Windows screen magnifier and visual tracker for selected game HUD ico
 
 [Italian guide](LEGGIMI.txt) · [English guide](README_EN.md) · [Changelog](CHANGELOG.md)
 
+## Screenshots / Schermate
+
+**In-game overlay / Overlay in gioco**
+
+![LenteBuff overlay showing enlarged buff counters in Diablo IV](lentebuff-overlay.webp)
+
+**Configuration / Configurazione**
+
+![LenteBuff configuration window with four tracked buff icons](lentebuff-configuration.webp)
+
+*Diablo IV screenshots are shown for demonstration only. Game artwork belongs to its respective rights holders and is not included in the app.*
+
 ## Download and use
 1. Download the Windows ZIP from the repository's Releases section.
 2. Extract it to a writable folder and run `LenteBuff.exe`. No Python installation is needed for the portable build.
